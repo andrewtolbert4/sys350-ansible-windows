@@ -1,0 +1,8 @@
+---
+# group_vars/all.yml: lab-wide values.
+# Throwaway lab credentials. Real deployments use ansible-vault:
+#   ansible-vault encrypt_string 'Real-Password' --name domain_admin_password
+# domain_admin_password matches the golden image's Administrator password so
+# the DC's WinRM login keeps working after the play resets it.
+domain_admin_password: "ChamplainWaze!"
+safe_mode_password: "Lab-SafeMode-2026"
